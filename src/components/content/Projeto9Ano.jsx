@@ -41,8 +41,8 @@ export default function Projeto9Ano() {
   return (
     <div className="space-y-8">
       <div className={`rounded-2xl border ${t.borderOpen} ${t.bgSoft} p-4 md:p-5`}>
-        <p className={`text-sm font-semibold uppercase tracking-widest ${t.text}`}>Projeto Coletivo</p>
-        <p className="mt-2 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+        <h4 className={`font-semibold ${t.text}`}>Projeto Coletivo</h4>
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Ao longo do ano, a turma deverá escolher coletivamente um sonho, uma necessidade ou um problema que
           possa ser transformado em projeto. Os estudantes participarão de todo o percurso: definição do tema,
           planejamento, elaboração do orçamento, divisão de responsabilidades, execução das ações,

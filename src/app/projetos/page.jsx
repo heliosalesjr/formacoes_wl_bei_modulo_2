@@ -12,7 +12,7 @@ export default function Projetos() {
       <main>
         <HeroBento
           title="Projetos"
-          subtitle="Como planejar e as sugestões do livro"
+          subtitle="Como planejar projetos a partir das sugestões do livro"
           tag="Módulo 2"
         />
         <ProjetosContentSection />

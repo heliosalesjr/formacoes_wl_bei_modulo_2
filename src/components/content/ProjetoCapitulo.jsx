@@ -4,6 +4,7 @@ import { THEMES } from "@/components/content/anoThemes";
 export default function ProjetoCapitulo({
   theme = "red",
   titulo,
+  tag,
   meta,
   descricao,
   pagina,
@@ -34,6 +35,11 @@ export default function ProjetoCapitulo({
         }`}
       >
         <div className={foto ? "min-w-0 md:w-1/2" : ""}>
+          {tag && (
+            <span className="mb-1.5 inline-block rounded-md border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-500 dark:border-slate-600 dark:text-slate-400">
+              {tag}
+            </span>
+          )}
           <h4 className="font-semibold text-slate-800 dark:text-slate-100">{titulo}</h4>
           {meta && (
             <p className={`mt-0.5 text-xs font-medium ${t.text}`}>{meta}</p>

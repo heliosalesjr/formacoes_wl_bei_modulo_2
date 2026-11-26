@@ -2,81 +2,110 @@ import ProjetoCapitulo from "@/components/content/ProjetoCapitulo";
 
 const THEME = "red";
 
-const cap1 = [
+const parte1 = [
   {
     numero: 1,
-    titulo: "Exposição das profissões",
-    descricao:
-      "Os alunos fazem uma pesquisa sobre duas profissões diferentes, descrevendo suas funções e importância social. A proposta estimula a valorização de todo tipo de trabalho e a compreensão das funções na sociedade.",
-    pagina: "Estudante, página 8",
+    titulo: "Pesquisa sobre profissões",
+    meta: "Capítulo 1 – De onde vem o dinheiro?  •  10 minutos de orientação, mais a pesquisa em casa",
+    descricao: [
+      "Cada aluno pesquisa duas profissões diferentes e registra o que seus profissionais fazem e como contribuem para a sociedade. A pesquisa pode partir de conversas com familiares, da observação do bairro ou de outras fontes indicadas pelo professor.",
+      "Ao compartilhar as descobertas, a turma conhece trabalhos que fazem parte do cotidiano e outros sobre os quais sabe pouco. A conversa ajuda a reconhecer a importância de diferentes profissões e a compreender como suas funções se relacionam com as necessidades da comunidade.",
+    ],
+    pagina: "Educador, páginas 24 e 25 • Estudante, página 8",
   },
   {
     numero: 2,
-    titulo: "Pesquisa de preços",
-    descricao:
-      "O objetivo desta atividade é comparar os preços dos itens da padaria mencionados na aula com os preços reais de uma padaria local, entendendo a dinâmica dos preços.",
-    pagina: "Estudante, página 12",
+    titulo: "Entrevistando um adulto",
+    meta: "Capítulo 1 – De onde vem o dinheiro?  •  35 minutos",
+    descricao: [
+      "Os alunos entrevistam um adulto próximo sobre sua profissão, utilizando um roteiro para conhecer sua rotina, a importância do trabalho que realiza e aquilo de que mais gosta na atividade. Além das perguntas propostas, cada criança pode acrescentar uma questão de seu interesse.",
+      "Depois, os registros são compartilhados com os colegas. A troca permite conhecer diferentes experiências profissionais e descobrir aspectos do trabalho que nem sempre são visíveis, exercitando a oralidade, a escuta e a organização das informações por escrito.",
+    ],
+    pagina: "Educador, páginas 25 a 27 • Estudante, página 9",
   },
   {
     numero: 3,
-    titulo: "Entrevistando um adulto",
-    descricao:
-      "Os alunos entrevistam um adulto sobre sua profissão, registrando as respostas em um roteiro de perguntas. A ideia é compreender a rotina profissional e o valor social do trabalho, exercitando oralidade, escuta e escrita.",
-    pagina: "Estudante, página 25",
+    titulo: "Exposição das profissões",
+    meta: "Capítulo 1 – De onde vem o dinheiro?  •  55 minutos para finalizar, apresentar e avaliar os cartazes, após o rascunho",
+    descricao: [
+      "Cada aluno escolhe uma profissão de seu interesse e transforma o que aprendeu em um cartaz informativo. A produção deve mostrar o que esse profissional faz e sua importância para a sociedade, combinando textos, desenhos, fotografias ou colagens.",
+      "Os cartazes são reunidos em uma exposição na sala ou em outro espaço da escola. Durante as apresentações, os alunos explicam suas escolhas e conhecem os trabalhos dos colegas. Ao final, a turma conversa sobre as descobertas e sobre as contribuições das profissões representadas.",
+    ],
+    pagina: "Educador, páginas 29 a 31 • Estudante, página 11",
   },
-];
-
-const cap2 = [
   {
     numero: 4,
-    titulo: "Encarte de preços",
-    descricao:
-      "Os estudantes pesquisam preços de produtos ou alimentos para comparar valores e refletir sobre diferenças de custo e escolhas de consumo consciente, aplicando noções básicas de cálculo e comparação de preços.",
-    pagina: "Estudante, página 43",
+    titulo: "Pesquisa de preços na padaria",
+    meta: "Capítulo 2 – Bateu uma fome! Onde vamos comer?  •  30 minutos em sala, mais a visita à padaria",
+    descricao: [
+      "Os preços apresentados na aula são comparados com os de uma padaria do bairro. Acompanhados por um adulto, os alunos pesquisam quanto custam o pãozinho, o café e o pão doce e registram os valores encontrados.",
+      "De volta à sala, a turma compara esses preços com os da padaria mencionada no livro, identificando quais produtos estão mais baratos ou mais caros. A conversa aproxima os cálculos das compras do dia a dia e mostra como pesquisar preços pode ajudar a fazer escolhas.",
+    ],
+    pagina: "Educador, páginas 44 e 45 • Estudante, página 25",
   },
-];
-
-const cap4 = [
   {
     numero: 5,
-    titulo: "O que quero comprar?",
-    descricao: "Os alunos escolhem um produto que desejam comprar com o dinheiro, estimulando autonomia e discernimento.",
-    pagina: "Estudante, página 65",
+    titulo: "Encarte de preços",
+    meta: "Capítulo 3 – Aprendendo a economizar dinheiro  •  5 minutos de orientação, mais a busca de encartes em casa",
+    descricao: [
+      "Cada aluno procura um encarte de mercado, de preferência de um estabelecimento próximo de sua casa, e o leva para a aula. Reunidos, os folhetos oferecem à turma diferentes exemplos de produtos, preços e ofertas encontrados no cotidiano.",
+      "Com o apoio do professor, os estudantes observam como essas informações são apresentadas e comparam valores entre os estabelecimentos. A atividade ajuda a compreender a utilidade dos encartes na pesquisa de preços e no planejamento das compras.",
+    ],
+    pagina: "Educador, páginas 63 e 64 • Estudante, página 43",
   },
-];
-
-const cap5 = [
   {
     numero: 6,
-    titulo: "Anúncio de promoção",
-    descricao:
-      "Os alunos pesquisam promoções no dia a dia, para entender como funcionam e quais estratégias são usadas para atrair consumidores.",
-    pagina: "Estudante, página 75",
-  },
-  {
-    numero: 7,
-    titulo: "Anúncio de parcelamento",
-    descricao:
-      "Os alunos pesquisam exemplos de parcelamento e refletem sobre as vantagens e cuidados ao comprar dessa forma.",
-    pagina: "Estudante, página 82",
+    titulo: "O que eu quero comprar?",
+    meta: "Capítulo 4 – Sonhando com um presente de aniversário  •  20 a 30 minutos (tempo sugerido)",
+    descricao: [
+      "Os alunos escolhem um produto que gostariam de comprar e pesquisam seu preço. Depois, registram quanto conseguiriam economizar e com que frequência poderiam guardar esse valor. Com essas informações, calculam o tempo necessário para alcançar o objetivo.",
+      "Ao comparar diferentes possibilidades de economia, a turma percebe como o valor guardado e a regularidade interferem nesse prazo. A proposta transforma um desejo em um pequeno planejamento e incentiva a reflexão sobre prioridades e escolhas de consumo.",
+    ],
+    pagina: "Educador, página 86 • Estudante, página 65",
   },
 ];
 
-const cap6 = [
+const parte2 = [
+  {
+    numero: 7,
+    titulo: "Anúncio de promoção",
+    meta: "Capítulo 5 – De olho nas promoções  •  pesquisa em casa + 15 a 20 minutos em sala (tempo sugerido)",
+    descricao: [
+      "Os alunos procuram uma promoção que chamou sua atenção e levam o anúncio para compartilhar com a turma. Podem apresentar materiais impressos, imagens ou outros registros que mostrem o produto, o preço e as condições da oferta.",
+      "Durante a conversa, a classe observa as estratégias usadas para atrair consumidores e discute se a promoção representa uma boa oportunidade de compra. O professor incentiva perguntas sobre a necessidade do produto e a vantagem do desconto, ajudando os estudantes a analisar as ofertas com mais atenção.",
+    ],
+    pagina: "Educador, página 97 • Estudante, página 75",
+  },
   {
     numero: 8,
-    titulo: "Reciclar garrafas de plástico",
-    descricao:
-      "Os alunos devem separar garrafas plásticas usadas em casa, lavá-las e levá-las à escola para coleta. Em sala, calculam quantas garrafas juntaram e projetam o total até o fim do ano, promovendo educação ambiental e cálculo aplicado.",
-    pagina: "Estudante, página 93",
-    foto: "/pets.webp",
+    titulo: "Anúncio de parcelamento",
+    meta: "Capítulo 5 – De olho nas promoções  •  pesquisa em casa + 15 a 20 minutos em sala (tempo sugerido)",
+    descricao: [
+      "Cada aluno pesquisa um anúncio de parcelamento e o apresenta aos colegas. A turma identifica o número de parcelas, o valor de cada uma e o total que seria pago pelo produto, colocando em prática os cálculos estudados.",
+      "Com esses dados, os estudantes discutem se o parcelamento anunciado parece vantajoso e se haveria possibilidade de desconto no pagamento à vista. A atividade ajuda a perceber a importância de analisar o custo total da compra antes de decidir como pagar.",
+    ],
+    pagina: "Educador, página 104 • Estudante, página 82",
   },
   {
     numero: 9,
+    titulo: "Reciclar garrafas de plástico",
+    meta: "Capítulo 6 – Minha responsabilidade como consumidor e cidadão  •  coleta em casa até a aula seguinte + 20 a 30 minutos em sala (tempo sugerido)",
+    descricao: [
+      "Com a ajuda da família, os alunos separam garrafas plásticas usadas em casa, lavam, secam e levam os materiais à escola. A participação das famílias aproxima a proposta da rotina doméstica e incentiva o hábito de separar resíduos para reciclagem.",
+      "Em sala, cada criança conta quantas garrafas trouxe, e a turma calcula o total reunido. Depois, estima quantas poderia juntar até o fim do ano se mantivesse o mesmo ritmo de coleta. Assim, contagem e cálculo se conectam à reflexão sobre consumo, descarte e responsabilidade ambiental.",
+    ],
+    pagina: "Educador, página 115 • Estudante, página 93",
+    foto: "/pets.webp",
+  },
+  {
+    numero: 10,
     titulo: "Cartaz de economia",
-    descricao:
-      "Os alunos produzem um cartaz sobre economia e sustentabilidade, estimulando responsabilidade coletiva e hábitos conscientes.",
-    pagina: "Estudante, página 94",
+    meta: "Capítulo 6 – Minha responsabilidade como consumidor e cidadão  •  50 minutos",
+    descricao: [
+      "Em duplas ou trios, os alunos pesquisam uma maneira sustentável de economizar água ou eletricidade. A ideia escolhida se transforma em um cartaz, com uma mensagem clara e recursos visuais que ajudem outras pessoas a compreender e adotar a prática apresentada.",
+      "Depois de preparar o rascunho e finalizar a produção, os grupos expõem os cartazes na escola. A turma compartilha as propostas e conversa sobre como aplicá-las no cotidiano, utilizando a comunicação para incentivar hábitos conscientes e o cuidado coletivo com os recursos naturais.",
+    ],
+    pagina: "Educador, páginas 116 a 118 • Estudante, página 94",
   },
 ];
 
@@ -106,11 +135,8 @@ function Grupo({ titulo, itens }) {
 export default function Projeto4Ano() {
   return (
     <div className="space-y-2">
-      <Grupo titulo="Capítulo 1" itens={cap1} />
-      <Grupo titulo="Capítulo 2" itens={cap2} />
-      <Grupo titulo="Capítulo 4" itens={cap4} />
-      <Grupo titulo="Capítulo 5" itens={cap5} />
-      <Grupo titulo="Capítulo 6" itens={cap6} />
+      <Grupo titulo="Parte 1 • Dinheiro não nasce em árvore" itens={parte1} />
+      <Grupo titulo="Parte 2 • Consumo sustentável e cidadania" itens={parte2} />
     </div>
   );
 }
