@@ -13,7 +13,7 @@ const objetivos = [
   },
   {
     icon: <FaBookOpen size={32} className="text-red-500" />,
-    title: 'Matriz de habilidades',
+    title: 'Matriz de Habilidades',
     description: 'Conhecer e interpretar a Matriz de habilidades.'
   },
   {

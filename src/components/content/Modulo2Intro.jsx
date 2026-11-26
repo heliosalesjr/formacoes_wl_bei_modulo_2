@@ -5,11 +5,57 @@ import Image from 'next/image'
 import { titleFont } from '@/lib/fonts'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules'
+import { CalendarCheck, Compass, Layers, Users } from 'lucide-react'
 
 import 'swiper/css'
 import 'swiper/css/autoplay'
 
 const images = ['em.png', 'ef1.png', 'ef2.png']
+
+// Fatias consecutivas do gradiente azul -> verde da BEI: lidas em sequencia,
+// os quatro cards formam uma unica rampa continua.
+const cards = [
+  {
+    titulo: 'Amplia e Aprofunda Conteúdos',
+    texto:
+      'Desenvolvimento profissional com novas estratégias para o ensino da educação financeira de maneira significativa e envolvente',
+    Icone: Layers,
+    de: '#1d4ed8',
+    para: '#0b6ea8',
+    matiz: '#1d4ed8',
+    matizEscura: '#60a5fa',
+  },
+  {
+    titulo: 'Transformação da Sala de Aula',
+    texto:
+      'Contribuição para o fortalecimento das salas de aula e de toda a comunidade escolar',
+    Icone: Users,
+    de: '#0b6ea8',
+    para: '#0d8a7a',
+    matiz: '#0b6ea8',
+    matizEscura: '#38bdf8',
+  },
+  {
+    titulo: 'Formação Cidadã',
+    texto:
+      'Promove reflexões, hábitos e atitudes que conscientizam sobre a responsabilidade de lidar com os desafios do mundo financeiro de forma crítica e autônoma',
+    Icone: Compass,
+    de: '#0d8a7a',
+    para: '#14a04c',
+    matiz: '#0d8a7a',
+    matizEscura: '#2dd4bf',
+  },
+  {
+    titulo: 'Integração ao Cotidiano Escolar',
+    texto:
+      'Espera-se que o educador se sinta ainda mais preparado para integrar a educação financeira no cotidiano escolar',
+    Icone: CalendarCheck,
+    de: '#14a04c',
+    para: '#22c55e',
+    matiz: '#14a04c',
+    matizEscura: '#4ade80',
+  },
+]
 
 const Modulo2Intro = () => {
   const ref = useMarkViewedOnVisible("modulo-2-intro");
@@ -24,9 +70,13 @@ const Modulo2Intro = () => {
         </h2>
 
         <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-          Dando sequência à formação sobre a coleção
-          <strong> Aprendendo a Lidar com Dinheiro</strong>,
-          o <strong>Módulo 2</strong> aprofunda o planejamento de aulas e projetos. Esta formação integra as ações de acompanhamento pedagógico da <strong>BEĨ Educação</strong>, voltada aos educadores que lecionam Matemática para as respectivas turmas, no formato autoinstrucional.
+          Dando sequência à formação sobre a coleção{" "}
+          <strong>Aprendendo a Lidar com Dinheiro</strong>, o{" "}
+          <strong>Módulo 2</strong> aprofunda o planejamento de aulas e
+          projetos. Esta formação integra as ações de acompanhamento pedagógico
+          da <strong>BEĨ Educação</strong>, voltada aos educadores que trabalham
+          a educação financeira a partir do material em suas turmas, no formato{" "}
+          <strong>autoinstrucional</strong>.
         </p>
 
         {/* Carrossel de imagens */}
@@ -56,30 +106,35 @@ const Modulo2Intro = () => {
 
 
       {/* === CARDS DE CONTEÚDO === */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 py-10">
-        <div className="bg-gradient-to-br from-blue-50 to-blue-100 dark:from-slate-800 dark:to-slate-800 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-300 flex items-center justify-center text-center">
-          <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed max-w-xs">
-            Este módulo amplia e aprofunda os conteúdos, fomentando o desenvolvimento profissional e apresentando novas estratégias para o ensino da educação financeira de maneira significativa e envolvente.
-          </p>
-        </div>
-
-        <div className="bg-gradient-to-br from-green-50 to-green-100 dark:from-slate-800 dark:to-slate-800 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-300 flex items-center justify-center text-center">
-          <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed max-w-xs">
-            Assim, contribui para transformar a sala de aula e fortalecer toda a comunidade escolar.
-          </p>
-        </div>
-
-        <div className="bg-gradient-to-br from-orange-50 to-yellow-100 dark:from-slate-800 dark:to-slate-800 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-300 flex items-center justify-center text-center">
-          <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed max-w-xs">
-            Ao concluir este módulo, espera-se que cada educador se sinta ainda mais preparado para integrar a educação financeira ao cotidiano escolar.
-          </p>
-        </div>
-
-        <div className="bg-gradient-to-br from-pink-50 to-purple-100 dark:from-slate-800 dark:to-slate-800 p-6 rounded-2xl shadow-sm hover:shadow-md transition duration-300 flex items-center justify-center text-center">
-          <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed max-w-xs">
-            Promovendo reflexões, hábitos e atitudes que contribuam para a formação de cidadãos mais conscientes, responsáveis e capazes de lidar com os desafios do mundo financeiro de forma crítica e autônoma.
-          </p>
-        </div>
+      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 py-10">
+        {cards.map(({ titulo, texto, Icone, de, para, matiz, matizEscura }) => (
+          <article
+            key={titulo}
+            style={{ '--matiz': matiz, '--matiz-escura': matizEscura }}
+            className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-800/60"
+          >
+            <div
+              aria-hidden="true"
+              className="h-1.5 w-full shrink-0"
+              style={{ backgroundImage: `linear-gradient(90deg, ${de}, ${para})` }}
+            />
+            <div className="flex flex-1 flex-col gap-3 p-6">
+              <Icone
+                aria-hidden="true"
+                strokeWidth={1.75}
+                className="h-7 w-7 text-[var(--matiz)] dark:text-[var(--matiz-escura)]"
+              />
+              <h3
+                className={`${titleFont.className} text-lg font-bold leading-snug text-slate-900 dark:text-white`}
+              >
+                {titulo}
+              </h3>
+              <p className="text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
+                {texto}
+              </p>
+            </div>
+          </article>
+        ))}
       </section>
 
 
