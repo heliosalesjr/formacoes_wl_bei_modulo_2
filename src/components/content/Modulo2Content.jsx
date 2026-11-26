@@ -29,7 +29,7 @@ const passos = [
       <>
         Sugerimos a aplicação das ferramentas apresentadas no Site 1 em{" "}
         <a
-          href="https://formacoes-wl-bei.vercel.app/material/#mat-3"
+          href="https://www.educacaofinanceiram1.beieducacaopedagogico.com/material/#mat-3"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-600 dark:text-blue-400 underline hover:text-blue-800 dark:hover:text-blue-200 transition-colors duration-200"

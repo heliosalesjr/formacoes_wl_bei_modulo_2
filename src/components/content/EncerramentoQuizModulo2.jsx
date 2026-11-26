@@ -103,19 +103,19 @@ const perguntas = [
         <tr>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">1. SMART</td>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">
-            ( ) Tornar os objetivos específicos, mensuráveis, atingíveis, relevantes e temporais
+            A) Organizar o planejamento respondendo às perguntas o que, por que, quem, quando, onde, como e quanto
           </td>
         </tr>
         <tr>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">2. 5W2H</td>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">
-            ( ) Organizar o planejamento respondendo às perguntas o que, por que, quem, quando, onde, como e quanto
+            B) Relacionar as habilidades da BNCC que serão trabalhadas em cada etapa do projeto
           </td>
         </tr>
         <tr>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">3. Matriz de Habilidades</td>
           <td className="border border-slate-300 dark:border-slate-600 px-3 py-2">
-            ( ) Relacionar as habilidades da BNCC que serão trabalhadas em cada etapa do projeto
+            C) Tornar os objetivos específicos, mensuráveis, atingíveis, relevantes e temporais
           </td>
         </tr>
       </tbody>

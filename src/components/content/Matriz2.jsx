@@ -54,13 +54,13 @@ const objetivosBNCC = [
   {
     label:
       "Opinar e defender ponto de vista sobre tema polêmico relacionado a situações vivenciadas na escola e/ou na comunidade, utilizando registro formal e estrutura adequada à argumentação, considerando a situação comunicativa e o tema/assunto do texto. ",
-    code: "EF04MA09",
+    code: "EF35LP15",
     caps: [1],
   },
 
   {
     label: "Números racionais: frações unitárias mais usuais (1/2, 1/3 e 1/4)",
-    code: "EF35LP04",
+    code: "EF04MA09",
     caps: [2],
   },
 

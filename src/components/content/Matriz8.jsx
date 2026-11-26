@@ -25,7 +25,7 @@ const objetivosBNCC = [
   },
   {
     label: "Volume de bloco retangular e Medidas de capacidade",
-    code: "EF04MA20 e EF08MA21",
+    code: "EF08MA20 e EF08MA21",
     caps: [1],
   },
   {

@@ -31,7 +31,11 @@ export default function WhGame() {
     setRespostas({ ...respostas, [letra]: value });
   };
 
+  const respondidas = perguntas.filter((p) => respostas[p.letra]).length;
+  const todasRespondidas = respondidas === perguntas.length;
+
   const verificarRespostas = () => {
+    if (!todasRespondidas) return;
     setMostrarResultado(true);
     const acertouTudo = perguntas.every(p => respostas[p.letra] === p.respostaCorreta);
     if (acertouTudo) {
@@ -114,14 +118,23 @@ export default function WhGame() {
         })}
       </div>
 
-      <div className="flex justify-center gap-6 mt-10">
+      <div className="flex flex-col items-center gap-3 mt-10">
         {!mostrarResultado ? (
-          <button
-            onClick={verificarRespostas}
-            className="px-6 py-3 bg-blue-600 hover:bg-blue-700 transition rounded text-white font-semibold"
-          >
-            Verificar Respostas
-          </button>
+          <>
+            <button
+              onClick={verificarRespostas}
+              disabled={!todasRespondidas}
+              aria-disabled={!todasRespondidas}
+              className="px-6 py-3 bg-blue-600 enabled:hover:bg-blue-700 transition rounded text-white font-semibold disabled:bg-slate-300 disabled:text-slate-500 disabled:cursor-not-allowed dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
+            >
+              Verificar Respostas
+            </button>
+            {!todasRespondidas && (
+              <p aria-live="polite" className="text-base text-slate-500 dark:text-slate-400">
+                Selecione as {perguntas.length} funções para verificar ({respondidas}/{perguntas.length}).
+              </p>
+            )}
+          </>
         ) : (
           <button
             onClick={resetar}
