@@ -10,7 +10,7 @@ import {
 const objetivosBNCC = [
   {
     label: "Revisão do 4º ano",
-    code: "EF04MA01-06, EF04MA11-15",
+    code: "",
     caps: [1],
   },
   {
@@ -130,7 +130,7 @@ export default function Matriz5() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-purple-100 dark:bg-purple-950 text-cyan-700 dark:text-cyan-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[1, 2, 3, 4].map((n) => (
                     <th key={n} className="p-3 text-center">
                       <Tooltip>
@@ -190,7 +190,7 @@ export default function Matriz5() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-purple-100 dark:bg-purple-950 text-cyan-700 dark:text-cyan-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[5, 6, 7].map((n) => (
                     <th key={n} className={`p-3 text-center ${n === 7 ? 'bg-orange-100 dark:bg-orange-950 text-cyan-700 dark:text-cyan-300' : ''}`}>
                       <Tooltip>

@@ -104,7 +104,7 @@ export default function Matriz8() {
         <table className="w-full text-left text-sm md:text-base">
           <thead className="bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-300 font-semibold">
             <tr>
-              <th className="p-3">Objetivo de Conhecimento</th>
+              <th className="p-3">Objeto de Conhecimento</th>
               {[1, 2, 3, 4].map((n) => (
                 <th key={n} className="p-3 text-center">
                   <Tooltip>

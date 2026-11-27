@@ -27,7 +27,20 @@ const MatrizIntro = () => {
 
       <div className="text-slate-700 dark:text-slate-200 space-y-5 text-lg leading-relaxed">
         <p>
-           No quadro geral a seguir encontram-se os Objetos de Conhecimento abordados pelo <strong>Livro do Estudante</strong>, com as habilidades de Matemática desenvolvidas, os temas de Educação Financeira e os Temas Interdisciplinares com Habilidades da <strong>BNCC</strong>.
+          No quadro geral a seguir encontram-se os Objetos de Conhecimento
+          abordados pelo <strong>Livro do Estudante</strong> de cada ano,
+          relacionados às habilidades da <strong>BNCC</strong> que
+          desenvolvem — de Matemática e, em alguns anos, também de Língua
+          Portuguesa e Geografia. As tabelas se referem a essa correspondência
+          com a BNCC.
+        </p>
+        <p>
+          Nas tabelas de cada ano, as colunas seguem a divisão adotada pelo
+          próprio livro: <strong>capítulos</strong> do 1º ao 5º ano,{" "}
+          <strong>partes</strong> do 6º ao 8º ano e <strong>etapas</strong> no
+          9º ano. Passe o cursor sobre o nome da coluna para ver o título
+          correspondente e sobre o Objeto de Conhecimento, do 1º ao 3º ano,
+          para ler o texto completo da habilidade.
         </p>
         <p>
           A <strong>BNCC</strong> define dez competências a serem trabalhadas e
@@ -86,7 +99,7 @@ const MatrizIntro = () => {
             className="cursor-pointer w-full max-w-3xl p-6 text-center rounded-xl shadow-md border border-blue-200 dark:border-blue-800 bg-gradient-to-r from-blue-100 to-blue-50 dark:from-blue-950 dark:to-blue-900 hover:from-blue-200 hover:to-blue-100 dark:hover:from-blue-900 dark:hover:to-blue-800 transition duration-300"
           >
             <p className="text-lg font-semibold text-blue-800 dark:text-blue-200">
-              Para saber mais sobre as Competências Gerais da BNCC, clique aqui para abrir um infográfico.
+              Ver infográfico das Competências Gerais
             </p>
           </div>
 

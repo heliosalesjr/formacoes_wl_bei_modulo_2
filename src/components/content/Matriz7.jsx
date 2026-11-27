@@ -9,6 +9,11 @@ import {
 
 const objetivosBNCC = [
   {
+    label: "Revisão do 6º ano",
+    code: "",
+    caps: [1],
+  },
+  {
     label: "Múltiplos e divisores de um número natural",
     code: "EF07MA01",
     caps: [1],
@@ -106,7 +111,7 @@ export default function Matriz7() {
         <table className="w-full text-left text-sm md:text-base">
           <thead className="bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 font-semibold">
             <tr>
-              <th className="p-3">Objetivo de Conhecimento</th>
+              <th className="p-3">Objeto de Conhecimento</th>
               {[1, 2, 3, 4].map((n) => (
                 <th key={n} className="p-3 text-center">
                   <Tooltip>

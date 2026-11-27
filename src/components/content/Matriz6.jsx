@@ -97,7 +97,7 @@ export default function Matriz6() {
         <table className="w-full text-left text-sm md:text-base">
           <thead className="bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-300 font-semibold">
             <tr>
-              <th className="p-3">Objetivo de Conhecimento</th>
+              <th className="p-3">Objeto de Conhecimento</th>
               {[1, 2, 3, 4, 5].map((n) => (
                 <th key={n} className="p-3 text-center">
                   <Tooltip>

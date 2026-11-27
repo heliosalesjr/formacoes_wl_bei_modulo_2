@@ -183,7 +183,7 @@ export default function Matriz2() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[1, 2, 3, 4].map((n) => (
                     <th key={n} className="p-3 text-center">
                       <Tooltip>
@@ -243,7 +243,7 @@ export default function Matriz2() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[5, 6, 7].map((n) => (
                     <th key={n} className="p-3 text-center">
                       <Tooltip>

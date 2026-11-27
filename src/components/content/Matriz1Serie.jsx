@@ -5,58 +5,79 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui/tooltip";
+import ObjetoLabel from "@/components/content/ObjetoLabel";
 
 
 const objetivosBNCC = [
   {
     label:
+      "Contagem de rotina, ascendente e descendente",
+    habilidade:
       "Contagem de rotina, contagem ascendente e descendente; utilizar números naturais como indicador de quantidade.",
     code: "EF01MA01",
     caps: [1, 2, 3, 4],
   },
   {
-    label: "Quantificação de elementos de uma coleção: contar de maneira exata ou aproximada.",
+    label: "Quantificação de elementos de uma coleção",
+    habilidade:
+      "Quantificação de elementos de uma coleção: contar de maneira exata ou aproximada.",
     code: "EF01MA02",
     caps: [1, 2, 3, 4],
   },
   {
     label:
+      "Estimativa e comparação de quantidades",
+    habilidade:
       "Quantificação de elementos de uma coleção: estimar e comparar quantidades de objetos de dois conjuntos; em torno de vinte elementos.",
     code: "EF01MA03",
     caps: [1, 2, 3, 4],
   },
   {
-    label: "Contar a quantidade de objetos de coleções até cem unidades.",
+    label: "Leitura, escrita e comparação de números naturais (até 100)",
+    habilidade:
+      "Contar a quantidade de objetos de coleções até cem unidades.",
     code: "EF01MA04",
     caps: [1, 2, 3, 4],
   },
   {
-    label: "Comparar números naturais de até duas ordens, com e sem o suporte da reta numérica.",
+    label: "Comparação de números naturais e reta numérica",
+    habilidade:
+      "Comparar números naturais de até duas ordens, com e sem o suporte da reta numérica.",
     code: "EF01MA05",
     caps: [2, 3, 4],
   },
   {
-    label: "Construir fatos básicos da adição.",
+    label: "Construção de fatos básicos da adição",
+    habilidade:
+      "Construir fatos básicos da adição.",
     code: "EF01MA06",
     caps: [1, 2, 3, 4],
   },
   {
-    label: "Compor e decompor número de até duas ordens, por meio de diferentes adições.",
+    label: "Composição e decomposição de números de até duas ordens",
+    habilidade:
+      "Compor e decompor número de até duas ordens, por meio de diferentes adições.",
     code: "EF01MA07",
     caps: [3, 4],
   },
   {
-    label: "Resolver problemas de adição e subtração (juntar, acrescentar, separar e retirar).",
+    label: "Problemas de adição e subtração (juntar, acrescentar, separar, retirar)",
+    habilidade:
+      "Resolver problemas de adição e subtração (juntar, acrescentar, separar e retirar).",
     code: "EF01MA08",
     caps: [4],
   },
   {
-    label: "Sequências recursivas (mais 1, mais 2, menos 1, menos 2).",
+    label: "Sequências recursivas (mais 1, mais 2, menos 1, menos 2)",
+    habilidade:
+      "Sequências recursivas (mais 1, mais 2, menos 1, menos 2).",
     code: "EF01MA10",
     caps: [1, 2, 3, 4],
   },
   {
-    label: "Reconhecer e relacionar valores de moedas e cédulas do sistema monetário brasileiro.",
+    label: "Sistema monetário brasileiro: moedas e cédulas",
+    habilidade:
+      "Reconhecer e relacionar valores de moedas e cédulas do sistema monetário brasileiro.",
     code: "EF01MA19",
     caps: [2, 3, 4],
   },
@@ -71,32 +92,44 @@ const titulosCapitulos = [
 
 const objetivosBNCC_parte2 = [
   {
-    label: "Construir fatos básicos da adição.",
+    label: "Construção de fatos básicos da adição",
+    habilidade:
+      "Construir fatos básicos da adição.",
     code: "EF01MA06",
     caps: [5, 6, 7],
   },
   {
-    label: "Compor e decompor número de até duas ordens, por meio de diferentes adições.",
+    label: "Composição e decomposição de números de até duas ordens",
+    habilidade:
+      "Compor e decompor número de até duas ordens, por meio de diferentes adições.",
     code: "EF01MA07",
     caps: [5, 6, 7],
   },
   {
-    label: "Resolver problemas de adição e subtração (juntar, acrescentar, separar e retirar).",
+    label: "Problemas de adição e subtração (juntar, acrescentar, separar, retirar)",
+    habilidade:
+      "Resolver problemas de adição e subtração (juntar, acrescentar, separar e retirar).",
     code: "EF01MA08",
     caps: [5, 6, 7],
   },
   {
-    label: "Sequências recursivas (mais 1, mais 2, menos 1, menos 2).",
+    label: "Sequências recursivas (mais 1, mais 2, menos 1, menos 2)",
+    habilidade:
+      "Sequências recursivas (mais 1, mais 2, menos 1, menos 2).",
     code: "EF01MA10",
     caps: [5, 6, 7],
   },
   {
-    label: "Ler dados expressos em tabelas e gráficos de colunas simples.",
+    label: "Leitura de tabelas e de gráficos de colunas simples",
+    habilidade:
+      "Ler dados expressos em tabelas e gráficos de colunas simples.",
     code: "EF01MA21",
     caps: [6, 7],
   },
   {
-    label: "Realizar pesquisa, envolvendo até duas variáveis categóricas.",
+    label: "Coleta e organização de informações de pesquisa",
+    habilidade:
+      "Realizar pesquisa, envolvendo até duas variáveis categóricas.",
     code: "EF01MA22",
     caps: [6, 7],
   },
@@ -127,7 +160,7 @@ export default function Matriz1Serie() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[1, 2, 3, 4].map((n) => (
                     <th key={n} className="p-3 text-center">
                       <Tooltip>
@@ -147,7 +180,7 @@ export default function Matriz1Serie() {
                 {objetivosBNCC.map((obj, i) => (
                   <tr key={i} className="hover:bg-orange-50/40 dark:hover:bg-orange-950/40 transition">
                     <td className="p-3">
-                      <span className="font-medium text-slate-800 dark:text-slate-100">{obj.label}</span>
+                      <ObjetoLabel obj={obj} />
                       {obj.code && (
                         <span className="text-orange-600 dark:text-orange-400 font-semibold ml-2">
                           ({obj.code})
@@ -186,7 +219,7 @@ export default function Matriz1Serie() {
             <table className="w-full text-left text-sm md:text-base">
               <thead className="bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-300 font-semibold">
                 <tr>
-                  <th className="p-3">Objetivo de Conhecimento</th>
+                  <th className="p-3">Objeto de Conhecimento</th>
                   {[5, 6, 7].map((n) => (
                     <th key={n} className="p-3 text-center">
                       <Tooltip>
@@ -206,7 +239,7 @@ export default function Matriz1Serie() {
                 {objetivosBNCC_parte2.map((obj, i) => (
                   <tr key={i} className="hover:bg-orange-50/40 dark:hover:bg-orange-950/40 transition">
                     <td className="p-3">
-                      <span className="font-medium text-slate-800 dark:text-slate-100">{obj.label}</span>
+                      <ObjetoLabel obj={obj} />
                       {obj.code && (
                         <span className="text-orange-600 dark:text-orange-400 font-semibold ml-2">
                           ({obj.code})

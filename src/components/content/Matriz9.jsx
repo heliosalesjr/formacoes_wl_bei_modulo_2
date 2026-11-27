@@ -34,7 +34,7 @@ const objetivosBNCC = [
     caps: [2],
   },
   {
-    label: "Gráficos de pizza",
+    label: "Gráficos de setores",
     code: "EF09MA21 e EF09MA22",
     caps: [2],
   },
@@ -81,7 +81,7 @@ export default function Matriz9() {
         <table className="w-full text-left text-sm md:text-base">
           <thead className="bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-semibold">
             <tr>
-              <th className="p-3">Objetivo de Conhecimento</th>
+              <th className="p-3">Objeto de Conhecimento</th>
               {[1, 2, 3, 4].map((n) => (
                 <th key={n} className="p-3 text-center">
                   <Tooltip>
