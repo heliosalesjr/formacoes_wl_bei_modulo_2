@@ -1,6 +1,7 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useMarkViewedOnVisible } from "@/hooks/useMarkViewedOnVisible";
+import { useQuizProgress } from "@/contexts/QuizProgressContext";
 import confetti from "canvas-confetti";
 import {
   AlertDialog,
@@ -203,6 +204,7 @@ const perguntas = [
 
 export default function EncerramentoQuizModulo2() {
   const ref = useMarkViewedOnVisible("modulo2-quiz");
+  const { registrarProgresso } = useQuizProgress();
   const [respostas, setRespostas] = useState({});
   const [feedback, setFeedback] = useState({
     open: false,
@@ -234,9 +236,13 @@ export default function EncerramentoQuizModulo2() {
   const closeFeedback = () =>
     setFeedback({ open: false, perguntaId: null, mensagem: "", correta: false });
 
-  const perguntasCorretas = Object.values(respostas).filter(
-    (resposta, index) => resposta === perguntas[index]?.correta
+  const perguntasCorretas = perguntas.filter(
+    (pergunta) => respostas[pergunta.id] === pergunta.correta
   ).length;
+
+  useEffect(() => {
+    registrarProgresso("modulo2-quiz", perguntasCorretas, perguntas.length);
+  }, [perguntasCorretas, registrarProgresso]);
 
   return (
     <div

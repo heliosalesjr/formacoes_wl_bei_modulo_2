@@ -11,7 +11,7 @@ const referencias = [
   },
   {
     autores: 'BEĨ EDUCAÇÃO.',
-    texto: 'Coleção Aprendendo a lidar com dinheiro: materiais do estudante e do educador do 1º ao 9º ano. [S. l.]: BEĨ Educação, [s. d.].',
+    texto: 'Coleção Aprendendo a Lidar com Dinheiro: materiais do estudante e do educador do 1º ao 9º ano. [S. l.]: BEĨ Educação, [s. d.].',
   },
   {
     autores: 'BENDER, William N.',
