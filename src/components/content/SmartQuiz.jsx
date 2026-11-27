@@ -17,25 +17,25 @@ const perguntas = [
     enunciado:
       "Qual das metas abaixo melhor representa a aplicação da ferramenta SMART em um projeto escolar com os alunos?",
     opcoes: [
-      "A) Incentivar os alunos a pensarem no futuro e refletirem sobre dinheiro.",
-      "B) Ajudar os alunos a economizarem, se possível, para alguma coisa que eles queiram.",
-      "C) Propor que cada aluno defina uma meta específica, como “juntar R$ 20 por semana, durante 5 semanas, para comprar um livro que custa R$ 100”.",
+      "A) Propor que cada aluno defina uma meta, como “juntar dinheiro até o fim do semestre para comprar um livro”.",
+      "B) Propor que cada aluno defina uma meta, como “juntar R$ 20 por semana, durante 5 semanas, para comprar um livro que custa R$ 100”.",
+      "C) Propor que cada aluno defina uma meta, como “juntar R$ 100 para comprar alguma coisa que eu queira”.",
     ],
-    correta: 2,
+    correta: 1,
     feedbacks: [
-      "Essa resposta é muito vaga. Pensar no futuro é importante, mas não define uma meta SMART.",
-      "Ainda está genérico demais. Economizar é bom, mas falta clareza, prazo e mensuração.",
+      "A meta da A não diz quanto juntar, e a da C não diz o que comprar nem até quando. A B tem valor, prazo e objetivo.",
       "Perfeito! Essa resposta é específica, mensurável, atingível, relevante e temporal — exatamente como propõe a metodologia SMART.",
+      "A meta da A não diz quanto juntar, e a da C não diz o que comprar nem até quando. A B tem valor, prazo e objetivo.",
     ],
   },
   {
     id: 2,
     enunciado:
-      "Durante uma atividade em sala de aula, a professora propõe que os alunos criem metas financeiras. Qual das opções a seguir mostra que a professora está aplicando corretamente a ferramenta SMART?",
+      "Durante uma atividade em sala de aula, o educador propõe que os estudantes criem metas financeiras. Qual das opções a seguir mostra que ele está aplicando corretamente a ferramenta SMART?",
     opcoes: [
-      "A) Ela pede que os alunos escrevam um texto livre sobre o que gostariam de ter no futuro.",
-      "B) Ela orienta os alunos a definirem metas específicas, com prazo, valor definido e justificativa pessoal.",
-      "C) Ela sugere que os alunos pensem em algo importante, mas deixa que decidam se querem escrever ou apenas conversar em grupo.",
+      "A) Ele pede que os estudantes escrevam um texto livre sobre o que gostariam de ter no futuro.",
+      "B) Ele orienta os estudantes a definirem metas específicas, com prazo, valor definido e justificativa pessoal.",
+      "C) Ele sugere que os estudantes pensem em algo importante, mas deixa que decidam se querem escrever ou apenas conversar em grupo.",
     ],
     correta: 1,
     feedbacks: [

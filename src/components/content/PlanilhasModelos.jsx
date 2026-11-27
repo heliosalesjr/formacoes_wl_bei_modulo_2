@@ -38,7 +38,7 @@ const PlanilhasModelos = () => {
         <span className="inline-block text-xs font-semibold tracking-widest uppercase text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full px-3 py-1 mb-4">
           Material de apoio
         </span>
-        <h2 className="text-4xl font-bold text-slate-600 dark:text-white mb-3">
+        <h2 className="text-2xl sm:text-4xl font-bold text-center bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent dark:bg-none dark:text-white mb-3">
           Leve as ferramentas para a sala de aula
         </h2>
         <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">

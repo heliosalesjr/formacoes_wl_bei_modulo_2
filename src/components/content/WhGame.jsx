@@ -26,19 +26,36 @@ const opcoes = [
 export default function WhGame() {
   const [respostas, setRespostas] = useState({});
   const [mostrarResultado, setMostrarResultado] = useState(false);
+  // letras erradas em verificações anteriores e letras cuja resposta já pode ser revelada
+  const [jaErrou, setJaErrou] = useState([]);
+  const [revelar, setRevelar] = useState([]);
+  const [aviso, setAviso] = useState(false);
 
   const handleChange = (letra, value) => {
     setRespostas({ ...respostas, [letra]: value });
+    setAviso(false);
   };
 
   const respondidas = perguntas.filter((p) => respostas[p.letra]).length;
   const todasRespondidas = respondidas === perguntas.length;
 
   const verificarRespostas = () => {
-    if (!todasRespondidas) return;
+    if (!todasRespondidas) {
+      setAviso(true);
+      return;
+    }
+    setAviso(false);
+
+    const erradas = perguntas
+      .filter((p) => respostas[p.letra] !== p.respostaCorreta)
+      .map((p) => p.letra);
+
+    // quem erra de novo tem a resposta certa revelada
+    setRevelar(erradas.filter((letra) => jaErrou.includes(letra)));
+    setJaErrou((prev) => [...new Set([...prev, ...erradas])]);
+
     setMostrarResultado(true);
-    const acertouTudo = perguntas.every(p => respostas[p.letra] === p.respostaCorreta);
-    if (acertouTudo) {
+    if (erradas.length === 0) {
       confetti();
     }
   };
@@ -46,6 +63,8 @@ export default function WhGame() {
   const resetar = () => {
     setRespostas({});
     setMostrarResultado(false);
+    setRevelar([]);
+    setAviso(false);
   };
   
   const ref = useMarkViewedOnVisible('ferramentas-5w2h-quiz');
@@ -110,7 +129,9 @@ export default function WhGame() {
                 >
                   {correta
                     ? "✅ Correto!"
-                    : `❌ Incorreto. Resposta correta: ${p.respostaCorreta}`}
+                    : revelar.includes(p.letra)
+                    ? `❌ Incorreto. Resposta correta: ${p.respostaCorreta}`
+                    : "❌ Incorreto."}
                 </p>
               )}
             </div>
@@ -123,15 +144,27 @@ export default function WhGame() {
           <>
             <button
               onClick={verificarRespostas}
-              disabled={!todasRespondidas}
               aria-disabled={!todasRespondidas}
-              className="px-6 py-3 bg-blue-600 enabled:hover:bg-blue-700 transition rounded text-white font-semibold disabled:bg-slate-300 disabled:text-slate-500 disabled:cursor-not-allowed dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
+              className={`px-6 py-3 transition rounded font-semibold ${
+                todasRespondidas
+                  ? "bg-blue-600 hover:bg-blue-700 text-white"
+                  : "bg-slate-300 text-slate-500 cursor-not-allowed dark:bg-slate-700 dark:text-slate-400"
+              }`}
             >
               Verificar Respostas
             </button>
             {!todasRespondidas && (
-              <p aria-live="polite" className="text-base text-slate-500 dark:text-slate-400">
-                Selecione as {perguntas.length} funções para verificar ({respondidas}/{perguntas.length}).
+              <p
+                aria-live="polite"
+                className={`text-base ${
+                  aviso
+                    ? "text-red-600 dark:text-red-400 font-semibold"
+                    : "text-slate-500 dark:text-slate-400"
+                }`}
+              >
+                {aviso
+                  ? "Escolha uma função para cada uma das sete perguntas antes de verificar."
+                  : `Selecione as ${perguntas.length} funções para verificar (${respondidas}/${perguntas.length}).`}
               </p>
             )}
           </>
