@@ -17,7 +17,8 @@ const Modulo2AoFinal = () => {
         <div className="relative w-full h-full min-h-[300px] overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
           <Image
             src="/check2.png"
-            alt="Imagem ilustrativa"
+            alt=""
+            aria-hidden="true"
             fill
             className="object-cover transition-transform duration-300 hover:scale-105"
             sizes="(max-width: 768px) 100vw, 33vw"

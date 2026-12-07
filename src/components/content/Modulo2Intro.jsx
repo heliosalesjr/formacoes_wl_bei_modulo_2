@@ -10,7 +10,11 @@ import { CalendarCheck, Compass, Layers, Users } from 'lucide-react'
 import 'swiper/css'
 import 'swiper/css/autoplay'
 
-const images = ['em.png', 'ef1.png', 'ef2.png']
+const images = [
+  { src: 'em.png', alt: 'Capas da coleção Educação Financeira para o Ensino Médio' },
+  { src: 'ef1.png', alt: 'Capas dos volumes 1 a 5 de Educação Financeira para o Ensino Fundamental Anos Iniciais' },
+  { src: 'ef2.png', alt: 'Capas da coleção Educação Financeira para o Ensino Fundamental Anos Finais' },
+]
 
 // Fatias consecutivas do gradiente azul -> verde da BEI: lidas em sequencia,
 // os quatro cards formam uma unica rampa continua.
@@ -91,8 +95,8 @@ const Modulo2Intro = () => {
             {images.map((img, idx) => (
               <SwiperSlide key={idx} className="relative h-full">
                 <Image
-                  src={`/${img}`}
-                  alt={`Slide ${idx + 1}`}
+                  src={`/${img.src}`}
+                  alt={img.alt}
                   fill
                   sizes="100vw"
                   quality={90}
