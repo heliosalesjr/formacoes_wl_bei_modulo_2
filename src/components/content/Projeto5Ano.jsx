@@ -30,7 +30,7 @@ const parte1 = [
     meta: "Capítulo 4 – Recebendo os meus presentes de aniversário  •  55 a 60 minutos",
     descricao: [
       "Nesta etapa do projeto da festa, os estudantes aprendem a planejar a quantidade de comida e bebida necessária para todos os participantes. Eles escolhem um salgado, um doce e uma bebida e registram no quadro. Depois, definem a quantidade por estudante e multiplicam pelo número de participantes, calculando o total necessário de cada item.",
-      "Com essas informações, a turma organiza a lista de ingredientes e suas quantidades. O professor acompanha os cálculos e incentiva os estudantes a explicar suas escolhas, relacionando o planejamento à preocupação de atender todos os convidados e evitar compras em excesso.",
+      "Com essas informações, a turma organiza a lista de ingredientes e suas quantidades. O educador acompanha os cálculos e incentiva os estudantes a explicar suas escolhas, relacionando o planejamento à preocupação de atender todos os convidados e evitar compras em excesso.",
     ],
     pagina: "Educador, páginas 70 e 71 • Estudante, páginas 48 e 49",
   },
@@ -53,7 +53,7 @@ const parte2 = [
     meta: "Capítulo 5 – Como é ser dona de uma loja de brinquedos  •  produção do cartaz + 15 minutos de troca de ideias",
     descricao: [
       "Os estudantes imaginam que possuem sua própria loja, escolhem o que gostariam de vender e criam um cartaz ilustrando sua loja e produtos. Depois, conversam com colegas sobre outras ideias de negócio, anotam cinco sugestões e circulam a que mais chamou sua atenção.",
-      "Ao compartilhar as propostas, a turma conhece diferentes interesses e possibilidades de negócio. O professor incentiva os estudantes a explicar suas escolhas e a escutar as ideias dos colegas, ampliando o repertório da classe e estimulando a criatividade e a visão empreendedora.",
+      "Ao compartilhar as propostas, a turma conhece diferentes interesses e possibilidades de negócio. O educador incentiva os estudantes a explicar suas escolhas e a escutar as ideias dos colegas, ampliando o repertório da classe e estimulando a criatividade e a visão empreendedora.",
     ],
     pagina: "Educador, página 102 • Estudante, página 75",
   },

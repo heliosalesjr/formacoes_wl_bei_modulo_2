@@ -8,7 +8,7 @@ import confetti from 'canvas-confetti'
 const checklistItems = [
   'Conheci os projetos sugeridos nos livros.',
   'Aprendi a interpretar a Matriz de Habilidades (Quadro Geral).',
-  'Conheci as ferramentas  SMART e 5W2H e suas aplicações em sala e com os projetos dos alunos.',
+  'Conheci as ferramentas  SMART e 5W2H e suas aplicações em sala e com os projetos dos estudantes.',
   
 ]
 

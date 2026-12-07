@@ -37,7 +37,7 @@ const MatrizSmart = () => {
 
       <div className="text-slate-700 dark:text-slate-200 space-y-5 text-lg leading-relaxed">
         <p>
-          Trabalhar metas com os alunos vai muito além de propor que eles
+          Trabalhar metas com os estudantes vai muito além de propor que eles
           “pensem no futuro” ou “economizem dinheiro”. Metas vagas geram
           frustração. Já as metas bem definidas ajudam a desenvolver senso de
           direção, responsabilidade e autonomia. Por isso, dentro do programa{" "}
@@ -51,9 +51,9 @@ const MatrizSmart = () => {
               S – Specific (Específica)
             </AccordionTrigger>
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
-              A meta precisa dizer exatamente o que o aluno quer. Evitamos
+              A meta precisa dizer exatamente o que o estudante quer. Evitamos
               generalizações como “guardar dinheiro” ou “ficar rico”.<br /><br />
-              <strong>Exemplo em sala:</strong> Peça aos alunos que transformem a
+              <strong>Exemplo em sala:</strong> Peça aos estudantes que transformem a
               frase “quero comprar um celular” em algo mais específico, como
               “quero comprar um celular usado, com boa câmera, que custa até R$
               800”.<br /><br />
@@ -68,10 +68,10 @@ const MatrizSmart = () => {
               M – Measurable (Mensurável)
             </AccordionTrigger>
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
-              A meta precisa poder ser medida. É importante saber se o aluno
+              A meta precisa poder ser medida. É importante saber se o estudante
               está se aproximando ou se afastando do objetivo.<br /><br />
               <strong>Exemplo:</strong> Se a meta for juntar R$ 100 em dois meses,
-              os alunos podem anotar semanalmente quanto conseguiram guardar e
+              os estudantes podem anotar semanalmente quanto conseguiram guardar e
               quanto ainda falta.<br /><br />
               <strong>Num projeto da turma:</strong> “Vender 60 itens e
               arrecadar R$ 300. Toda sexta a turma confere no cartaz quanto já
@@ -84,7 +84,7 @@ const MatrizSmart = () => {
               A – Achievable (Atingível)
             </AccordionTrigger>
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
-              A meta deve ser possível dentro da realidade de cada aluno. A ideia
+              A meta deve ser possível dentro da realidade de cada estudante. A ideia
               é desafiar, mas não desmotivar.<br /><br />
               <strong>Dica pedagógica:</strong> Aqui é importante ouvir os
               estudantes e conhecer a realidade de cada um: de onde pode vir o
@@ -101,7 +101,7 @@ const MatrizSmart = () => {
               R – Relevant (Relevante)
             </AccordionTrigger>
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
-              A meta precisa ter sentido. Se não for importante para o aluno, ele
+              A meta precisa ter sentido. Se não for importante para o estudante, ele
               dificilmente manterá o esforço.<br /><br />
               <strong>Exemplo:</strong> “Quero juntar R$ 50 para comprar tinta e
               pincéis, porque gosto de desenhar e quero melhorar meus
@@ -117,7 +117,7 @@ const MatrizSmart = () => {
               T – Time-based (Temporal)
             </AccordionTrigger>
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
-              Toda meta precisa de prazo. Um prazo razoável ajuda o aluno a
+              Toda meta precisa de prazo. Um prazo razoável ajuda o estudante a
               organizar os passos.<br /><br />
               <strong>Exemplo:</strong> “Quero juntar R$ 150 até o final do
               trimestre para comprar um tênis novo.”<br /><br />

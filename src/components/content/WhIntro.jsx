@@ -59,7 +59,7 @@ const WhIntro = () => {
               É a definição da ação. O foco deve ser direto.<br /><br />
               <strong>Exemplo:</strong> “Juntar R$ 80 para comprar uma mochila nova.”<br /><br />
               Aqui é importante evitar respostas amplas como “quero economizar”.
-              Ajude os alunos a escreverem o ‘o quê’ de forma objetiva.<br /><br />
+              Ajude os estudantes a escreverem o ‘o quê’ de forma objetiva.<br /><br />
               <strong>Num projeto da turma:</strong> “Montar um minimercado com produtos feitos pela turma.”
             </AccordionContent>
           </AccordionItem>
@@ -98,7 +98,7 @@ const WhIntro = () => {
             <AccordionContent className="leading-relaxed text-slate-700 dark:text-slate-300">
               Trata do tempo de execução.<br /><br />
               <strong>Exemplo:</strong> “Vou guardar R$ 10 por semana, começando hoje e terminando em oito semanas.”<br /><br />
-              Aqui os alunos aprendem a dividir metas em pequenas etapas.<br /><br />
+              Aqui os estudantes aprendem a dividir metas em pequenas etapas.<br /><br />
               <strong>Num projeto da turma:</strong> “Produção nas três semanas anteriores e venda
               na última sexta-feira do mês.”
             </AccordionContent>

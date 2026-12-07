@@ -40,7 +40,7 @@ const Modulo2AoFinal = () => {
             Aplicar as <strong>ferramentas SMART e 5W2H </strong>para planejar metas e ações concretas, estimulando o protagonismo e a autonomia dos estudantes.
           </p>
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            Planejar <strong>aulas baseadas na metodologia de Aprendizagem Baseada em Projetos (ABP)</strong>, promovendo o engajamento e a participação ativa dos alunos.
+            Planejar <strong>aulas baseadas na metodologia de Aprendizagem Baseada em Projetos (ABP)</strong>, promovendo o engajamento e a participação ativa dos estudantes.
           </p>
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
             Utilizar <strong>roteiros e modelos de projetos </strong>para orientar a realização de projetos significativos, conectados ao cotidiano e à realidade da comunidade escolar.

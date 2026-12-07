@@ -6,7 +6,7 @@ const planilhas = [
     label: "SMART",
     title: "Planilha de Metas SMART",
     description:
-      "Modelo pronto para seus alunos definirem e acompanharem metas bem estruturadas — específicas, mensuráveis, atingíveis, relevantes e com prazo. É só abrir, fazer uma cópia e aplicar!",
+      "Modelo pronto para seus estudantes definirem e acompanharem metas bem estruturadas — específicas, mensuráveis, atingíveis, relevantes e com prazo. É só abrir, fazer uma cópia e aplicar!",
     href: "https://docs.google.com/spreadsheets/d/1VYOu9T_fnvbgDQ1hQHCj7XfPdFroNFxu/edit?usp=sharing&ouid=116777454560124583783&rtpof=true&sd=true",
     gradient: "from-orange-500 to-orange-600",
     shadowColor: "hover:shadow-orange-200 dark:hover:shadow-orange-900/40",
@@ -16,7 +16,7 @@ const planilhas = [
     label: "5W2H",
     title: "Planilha 5W2H",
     description:
-      "Modelo de plano de ação com as 7 perguntas-chave para guiar seus alunos no planejamento de projetos e atividades de forma clara e organizada. Disponível para cópia ou download.",
+      "Modelo de plano de ação com as 7 perguntas-chave para guiar seus estudantes no planejamento de projetos e atividades de forma clara e organizada. Disponível para cópia ou download.",
     href: "https://docs.google.com/spreadsheets/d/1BIzDQfZhVTvF7QRNcIMCeI_G5xKOWmsv/edit?usp=sharing&ouid=116777454560124583783&rtpof=true&sd=true",
     gradient: "from-emerald-500 to-emerald-600",
     shadowColor: "hover:shadow-emerald-200 dark:hover:shadow-emerald-900/40",
@@ -42,7 +42,7 @@ const PlanilhasModelos = () => {
           Leve as ferramentas para a sala de aula
         </h2>
         <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-          Preparamos planilhas prontas para você usar diretamente com seus alunos.
+          Preparamos planilhas prontas para você usar diretamente com seus estudantes.
           Abra o link, faça uma cópia no Google Sheets ou baixe em Excel — e já pode aplicar!
         </p>
       </div>

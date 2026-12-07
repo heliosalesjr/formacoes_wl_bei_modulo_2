@@ -108,7 +108,7 @@ B. Conteúdos procedimentais:
 
 São aqueles que envolvem o **“saber fazer”**, ou seja, a realização de ações e de exercícios de reflexão sobre a própria atividade e sua aplicação em diferentes contextos. Tornam claro o caráter significativo do que é ensinado e sua aplicação no dia a dia.
 
-➡ Que procedimentos os estudantes precisam saber? Exemplos: aplicar a Matemática nos trabalhos que foram propostos pelo professor; aplicar a Matemática em situações-problema; calcular uma grandeza proporcional a outra por meio de regra de três; resolver uma equação; construir um gráfico.
+➡ Que procedimentos os estudantes precisam saber? Exemplos: aplicar a Matemática nos trabalhos que foram propostos pelo educador; aplicar a Matemática em situações-problema; calcular uma grandeza proporcional a outra por meio de regra de três; resolver uma equação; construir um gráfico.
 
 C. Conteúdos atitudinais:
 
@@ -155,7 +155,7 @@ As partes posteriores serão detalhadas à medida que forem definidas, a depende
   },
   {
     title: "Passo 10: Culminância para celebração e apresentação dos resultados",
-    content: `O educador deve marcar, junto com os estudantes e com a gestão da escola, uma **data para apresentar os resultados** do projeto para o público a ser escolhido: outros professores, outras turmas, a comunidade do bairro, entre outros.`,
+    content: `O educador deve marcar, junto com os estudantes e com a gestão da escola, uma **data para apresentar os resultados** do projeto para o público a ser escolhido: outros educadores, outras turmas, a comunidade do bairro, entre outros.`,
   },
 ]
 

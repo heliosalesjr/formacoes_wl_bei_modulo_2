@@ -21,22 +21,22 @@ const perguntas = [
       "A) Uma sequência de aulas conectadas entre si.",
       "B) Um conjunto de atividades pontuais e sem avaliação.",
       "C) Um percurso de aprendizagem com propósito definido, desenvolvido coletivamente pelos estudantes.",
-      "D) Um planejamento exclusivo do professor, sem participação dos alunos.",
+      "D) Um planejamento exclusivo do educador, sem participação dos estudantes.",
     ],
     correta: 2,
     feedbacks: [
       "Incorreto. Embora uma sequência de aulas possa fazer parte, o projeto didático é mais amplo e tem propósito definido.",
       "Incorreto. Projetos didáticos não são atividades pontuais, mas percursos planejados e avaliados.",
       "Correto! O projeto didático é uma metodologia ativa com propósito definido, desenvolvida coletivamente pelos estudantes.",
-      "Incorreto. O planejamento é compartilhado, e os alunos participam ativamente da construção do projeto.",
+      "Incorreto. O planejamento é compartilhado, e os estudantes participam ativamente da construção do projeto.",
     ],
   },
   {
     id: 2,
     enunciado:
-      "O principal papel do professor na condução de projetos didáticos é:",
+      "O principal papel do educador na condução de projetos didáticos é:",
     opcoes: [
-      "A) Avaliar os alunos ao final do processo.",
+      "A) Avaliar os estudantes ao final do processo.",
       "B) Organizar todo o projeto sozinho.",
       "C) Atuar como mediador e orientador do percurso de aprendizagem.",
       "D) Manter o foco apenas nos resultados mensuráveis.",
@@ -44,15 +44,15 @@ const perguntas = [
     correta: 2,
     feedbacks: [
       "Incorreto. Avaliar é importante, mas o papel central é o de mediação durante todo o processo.",
-      "Incorreto. O projeto é construído coletivamente, não apenas pelo professor.",
-      "Perfeito! O professor atua como mediador e orientador, estimulando reflexão e autonomia dos alunos.",
+      "Incorreto. O projeto é construído coletivamente, não apenas pelo educador.",
+      "Perfeito! O educador atua como mediador e orientador, estimulando reflexão e autonomia dos estudantes.",
       "Incorreto. O foco está no processo de aprendizagem, não apenas em resultados numéricos.",
     ],
   },
   {
     id: 3,
     enunciado:
-      "Verdadeiro ou Falso: Um projeto didático deve sempre partir de um tema proposto pelo professor, sem considerar o interesse da turma.",
+      "Verdadeiro ou Falso: Um projeto didático deve sempre partir de um tema proposto pelo educador, sem considerar o interesse da turma.",
     opcoes: ["Verdadeiro", "Falso"],
     correta: 1,
     feedbacks: [
@@ -143,7 +143,7 @@ const perguntas = [
     opcoes: [
       "A) Criar estratégias de marketing para o projeto.",
       "B) Definir o cronograma e responsabilidades de cada ação.",
-      "C) Avaliar o desempenho individual dos alunos.",
+      "C) Avaliar o desempenho individual dos estudantes.",
       "D) Substituir o planejamento pedagógico.",
     ],
     correta: 1,

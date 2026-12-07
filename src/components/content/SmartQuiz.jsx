@@ -15,11 +15,11 @@ const perguntas = [
   {
     id: 1,
     enunciado:
-      "Qual das metas abaixo melhor representa a aplicação da ferramenta SMART em um projeto escolar com os alunos?",
+      "Qual das metas abaixo melhor representa a aplicação da ferramenta SMART em um projeto escolar com os estudantes?",
     opcoes: [
-      "A) Propor que cada aluno defina uma meta, como “juntar dinheiro até o fim do semestre para comprar um livro”.",
-      "B) Propor que cada aluno defina uma meta, como “juntar R$ 20 por semana, durante 5 semanas, para comprar um livro que custa R$ 100”.",
-      "C) Propor que cada aluno defina uma meta, como “juntar R$ 100 para comprar alguma coisa que eu queira”.",
+      "A) Propor que cada estudante defina uma meta, como “juntar dinheiro até o fim do semestre para comprar um livro”.",
+      "B) Propor que cada estudante defina uma meta, como “juntar R$ 20 por semana, durante 5 semanas, para comprar um livro que custa R$ 100”.",
+      "C) Propor que cada estudante defina uma meta, como “juntar R$ 100 para comprar alguma coisa que eu queira”.",
     ],
     correta: 1,
     feedbacks: [
