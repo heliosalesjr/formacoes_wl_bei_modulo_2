@@ -23,6 +23,7 @@ const parte1 = [
     ],
     pagina: "Educador, páginas 64 e 65 • Estudante, páginas 42 e 43",
     foto: "/piggyb.webp",
+    fotoAlt: "Três cofres de porquinho cor-de-rosa de tamanhos diferentes, lado a lado, com moedas sobre a mesa",
   },
   {
     numero: 3,

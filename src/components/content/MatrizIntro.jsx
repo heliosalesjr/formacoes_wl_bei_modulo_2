@@ -86,7 +86,7 @@ const MatrizIntro = () => {
           <div className="flex justify-center">
             <Image
               src="/matriz_habilidades.png"
-              alt="Matriz de Habilidades"
+              alt="Diagrama circular reunindo as dez Competências Gerais da BNCC, listadas acima"
               width={800}
               height={800}
               className="max-w-full max-h-full object-cover rounded-lg shadow-lg"
@@ -109,7 +109,7 @@ const MatrizIntro = () => {
               <Zoom>
                 <img
                   src="/competencias_gerais.jpeg"
-                  alt="Competências Gerais da BNCC"
+                  alt="Infográfico As Competências Gerais da BNCC: as dez competências numeradas em torno de um círculo — 1. Conhecimento; 2. Pensamento científico, crítico e criativo; 3. Senso estético e repertório cultural; 4. Comunicação; 5. Cultura digital; 6. Autogestão; 7. Argumentação; 8. Autoconhecimento e autocuidado; 9. Empatia e cooperação; 10. Autonomia. Cada uma acompanha uma descrição e um complemento iniciado por 'para'."
                   style={{
                     maxWidth: "800px",
                     width: "100%",

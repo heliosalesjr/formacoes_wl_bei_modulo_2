@@ -33,7 +33,7 @@ const Modulo2Situacao = () => {
             >
               <Image
                 src="/proj1.jpg"
-                alt="Aprendizagem baseada em projetos"
+                alt="Pessoa lendo ao anoitecer um livro aberto de onde saem luzes acesas"
                 fill
                 className="object-cover object-center"
                 priority

@@ -9,6 +9,7 @@ export default function ProjetoCapitulo({
   descricao,
   pagina,
   foto,
+  fotoAlt,
   isLast,
 }) {
   const t = THEMES[theme] ?? THEMES.red;
@@ -59,7 +60,7 @@ export default function ProjetoCapitulo({
         {foto && (
           <div className="min-w-0 md:w-1/2">
             <div className="relative aspect-video w-full overflow-hidden rounded-xl border dark:border-slate-700 shadow-sm">
-              <Image src={foto} alt={titulo} fill className="object-cover" />
+              <Image src={foto} alt={fotoAlt ?? titulo} fill className="object-cover" />
             </div>
           </div>
         )}

@@ -96,6 +96,7 @@ const parte2 = [
     ],
     pagina: "Educador, página 115 • Estudante, página 93",
     foto: "/pets.webp",
+    fotoAlt: "Garrafas plásticas transparentes vazias, amontoadas para reciclagem",
   },
   {
     numero: 10,

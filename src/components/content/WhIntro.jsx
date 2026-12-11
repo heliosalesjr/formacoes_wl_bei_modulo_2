@@ -29,7 +29,7 @@ const WhIntro = () => {
       <div className="flex justify-center mb-8">
         <Image
           src="/5w2h_new.png"
-          alt="Imagem da ferramenta 5W2H"
+          alt="Diagrama circular da ferramenta 5W2H, com sete perguntas em torno do centro: O quê? (What), Por quê? (Why), Onde? (Where), Quando? (When), Quem? (Who), Como? (How) e Quanto custa? (How much)"
           width={1670}
           height={942}
           className="h-auto w-full max-w-2xl rounded-lg shadow-lg"

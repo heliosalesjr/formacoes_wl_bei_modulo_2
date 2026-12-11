@@ -46,6 +46,7 @@ const parte2 = [
     ],
     pagina: "Educador, páginas 81 e 82",
     foto: "/beijinho.webp",
+    fotoAlt: "Bandeja de brigadeiros e beijinhos em forminhas de papel cor-de-rosa",
   },
 ];
 

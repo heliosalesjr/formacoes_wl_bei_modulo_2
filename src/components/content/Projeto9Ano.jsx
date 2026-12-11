@@ -25,6 +25,7 @@ const etapas = [
       "A turma dará continuidade às atividades planejadas, mantendo registros dos avanços, das dificuldades e dos resultados parciais. Um novo monitoramento permitirá avaliar o andamento do projeto e tomar decisões para corrigir rotas, reorganizar responsabilidades ou adaptar ações e recursos. A etapa corresponde aos capítulos 6, 7 e 8.",
     pagina: "Educador, páginas 43 a 47",
     foto: "/projeto.webp",
+    fotoAlt: "Duas pessoas a uma mesa redonda: uma anota em uma prancheta ao lado de um celular com a calculadora aberta, a outra usa um notebook",
   },
   {
     numero: 4,

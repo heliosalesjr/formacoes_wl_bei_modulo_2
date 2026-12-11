@@ -33,6 +33,7 @@ const parte1 = [
     ],
     pagina: "Educador, páginas 58 e 59",
     foto: "/fruits.webp",
+    fotoAlt: "Banca de feira com caixas de bananas, maçãs, laranjas, limões, pepinos e pimentões",
   },
   {
     numero: 4,

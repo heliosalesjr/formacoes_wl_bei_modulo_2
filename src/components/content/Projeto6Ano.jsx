@@ -24,6 +24,7 @@ const partes = [
       "A atividade convida os estudantes a produzir, em duplas, um podcast de até cinco minutos com sugestões para economizar nas compras de supermercado. Antes da gravação, eles deverão elaborar um roteiro, definir o título e organizar as informações em uma sequência clara, considerando que o conteúdo será ouvido por pessoas com diferentes conhecimentos sobre Educação Financeira.",
     pagina: "Educador, páginas 27 e 28",
     foto: "/podcast.jpg",
+    fotoAlt: "Pessoa de fones de ouvido falando ao microfone sobre a mesa, durante a gravação de um podcast",
   },
   {
     numero: 4,

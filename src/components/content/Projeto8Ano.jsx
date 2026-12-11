@@ -17,6 +17,7 @@ const partes = [
       "A atividade propõe a criação, em duplas, de um infográfico que explique a origem da conta-poupança, seu funcionamento e suas vantagens. Os estudantes poderão pesquisar informações complementares e incluir exemplos de rendimentos mensais, articulando textos curtos e elementos visuais. Ao final, os trabalhos serão compartilhados com a turma.",
     pagina: "Educador, páginas 24 a 26",
     foto: "/info.png",
+    fotoAlt: "Ilustração de infográfico: ícones em círculos ligados por uma linha, apontando para um painel em branco",
   },
   {
     numero: 3,

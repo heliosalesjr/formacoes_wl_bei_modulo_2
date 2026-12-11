@@ -34,6 +34,7 @@ const parte1 = [
     ],
     pagina: "Educador, página 55 • Estudante, página 36",
     foto: "/receita.webp",
+    fotoAlt: "Creme sendo despejado em copinhos forrados com biscoitos, no preparo de uma sobremesa",
   },
 ];
 

@@ -31,6 +31,7 @@ const partes = [
       "A proposta combina sala de aula invertida e produção coletiva. Inicialmente, os estudantes deverão revisar, em casa, os conteúdos e exercícios do livro, registrando os principais aprendizados. Em sala, organizados em grupos, responderão a perguntas sobre Educação Financeira e Matemática e reunirão as respostas em um mural físico ou digital, formando uma síntese do percurso realizado.",
     pagina: "Educador, páginas 27 e 28",
     foto: "/wall.webp",
+    fotoAlt: "Estudantes uniformizados reunidos em frente a computadores, diante de uma parede decorada com ilustrações",
   },
 ];
 

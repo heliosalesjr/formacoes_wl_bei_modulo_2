@@ -20,7 +20,7 @@ const MatrizSmart = () => {
       <div className="flex justify-center mb-6">
         <Image
           src="/smart_logo.png"
-          alt="Imagem da ferramenta SMART"
+          alt="As letras S, M, A, R e T, cada uma em um bloco de cor diferente"
           width={1549}
           height={224}
           className="h-auto w-full max-w-xl"
